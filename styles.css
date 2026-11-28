@@ -476,3 +476,34 @@ body{font-size:16px;line-height:1.65;letter-spacing:.005em}
 @media(max-width:540px){.featured-products-grid{grid-template-columns:1fr}.featured-section{padding-top:35px;padding-bottom:35px}.featured-product-image{height:240px}.featured-product-link{width:100%}}
 
 button.buy-now-button:disabled { opacity: .55; cursor: not-allowed; }
+
+
+/* Essex Moto MAX NEON: electric blue on deep black, applied site-wide. */
+:root{--moto-neon:#27dfff;--moto-electric:#268dff;--moto-bright:#a7f9ff;--moto-night:#020915;--moto-glow:0 0 9px rgba(39,223,255,.65),0 0 23px rgba(30,126,255,.42),0 0 40px rgba(30,126,255,.18)}
+body{background:radial-gradient(ellipse at 80% 5%,rgba(0,111,255,.18),transparent 37%),radial-gradient(ellipse at 7% 50%,rgba(0,225,255,.07),transparent 50%),var(--moto-night);color:#f5fcff}
+.topline{background:#010713;color:#b8edff;border-bottom:1px solid #1bb9f0;letter-spacing:.18em;text-shadow:0 0 10px rgba(39,223,255,.34)}
+.header{background:rgba(2,10,25,.97);border-bottom:2px solid var(--moto-neon);box-shadow:0 0 12px rgba(39,223,255,.65),0 10px 28px rgba(0,97,255,.18);backdrop-filter:blur(12px)}
+.brand-image img{filter:drop-shadow(0 0 10px rgba(38,151,255,.5))}
+.menu-toggle{color:var(--moto-bright);text-shadow:0 0 12px var(--moto-neon)}
+.nav a:hover,.nav a:focus-visible,.text-link:hover{color:var(--moto-bright);text-shadow:0 0 12px var(--moto-neon)}
+.button-blue,.nav .nav-cta,.filter.active,.subfilter.active{background:linear-gradient(115deg,#0576f7,#00b9ff 55%,#0479fa);color:#fff;border:1px solid #62eaff;box-shadow:0 0 8px rgba(24,209,255,.75),0 0 25px rgba(0,115,255,.48),inset 0 1px rgba(255,255,255,.32);text-shadow:0 1px 2px rgba(0,24,75,.7);transition:box-shadow .2s ease,transform .2s ease,filter .2s ease}
+.button-blue:hover,.button-blue:focus-visible,.nav .nav-cta:hover,.filter.active:hover,.subfilter.active:hover{box-shadow:0 0 15px rgba(39,223,255,.95),0 0 42px rgba(0,135,255,.6),inset 0 1px rgba(255,255,255,.35);filter:brightness(1.12);transform:translateY(-2px)}
+.button-outline,.filter,.subfilter{border-color:#2b9ee5;box-shadow:inset 0 0 12px rgba(15,139,241,.14);transition:border-color .2s,box-shadow .2s}
+.button-outline:hover,.filter:hover,.subfilter:hover{border-color:var(--moto-neon);box-shadow:0 0 15px rgba(39,223,255,.45);color:#eaffff}
+.hero{background:radial-gradient(ellipse at 78% 40%,rgba(8,110,239,.34),transparent 46%),radial-gradient(ellipse at 14% 80%,rgba(1,211,255,.13),transparent 50%),#030c1d}
+.hero h1 span,.eyebrow,.section-heading h2 span{color:var(--moto-neon);text-shadow:0 0 12px rgba(18,214,255,.65),0 0 35px rgba(0,110,255,.4)}
+.hero-art{border:2px solid #1acbff;box-shadow:0 0 15px rgba(26,203,255,.5),0 0 45px rgba(0,110,255,.28),0 20px 45px rgba(0,0,0,.6)}
+.section-heading h2,.stock-heading h2,.contact h2,.supplier-band h2{color:#f8feff;text-shadow:0 0 17px rgba(15,135,255,.38)}
+.category-card,.product-card,.featured-product,.package-card{border-color:#138ed5;box-shadow:0 0 0 1px rgba(2,191,255,.16),0 0 17px rgba(0,114,255,.16);transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease}
+.category-card:hover,.product-card:hover,.featured-product:hover,.package-card:hover{border-color:var(--moto-neon);box-shadow:0 0 12px rgba(19,209,255,.45),0 0 35px rgba(0,112,255,.24);transform:translateY(-2px)}
+.product-price,.featured-product-price{color:#fff;text-shadow:0 0 14px rgba(0,177,255,.34)}
+.stock-label{border-color:rgba(68,240,206,.52);box-shadow:0 0 12px rgba(4,200,158,.14)}
+.basket-toggle{border-color:var(--moto-bright);box-shadow:var(--moto-glow)}
+.basket-panel .basket-sheet{border:2px solid #22c6ff;box-shadow:0 0 26px rgba(18,191,255,.45),0 0 70px rgba(1,104,255,.18)}
+.basket-panel .basket-head,.basket-total{border-color:#208fd2}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--moto-bright);outline-offset:3px}
+.featured-section,.trust-strip{background:linear-gradient(140deg,#05172c,#071a34 45%,#020a18)}
+.featured-collections a{border-color:#1a9ce1;box-shadow:0 0 12px rgba(3,154,255,.18)}
+.featured-collections a:hover{border-color:var(--moto-neon);box-shadow:0 0 18px rgba(39,223,255,.48)}
+@media(max-width:600px){.header{box-shadow:0 0 9px rgba(39,223,255,.4)}.button-blue{box-shadow:0 0 9px rgba(39,223,255,.55),0 0 17px rgba(0,109,255,.34)}.category-card,.product-card,.featured-product{box-shadow:0 0 12px rgba(0,118,255,.16)}}
+@media(prefers-reduced-motion:reduce){.button-blue,.nav .nav-cta,.filter,.subfilter,.category-card,.product-card,.featured-product,.package-card{transition:none!important}.button-blue:hover,.category-card:hover,.product-card:hover,.featured-product:hover,.package-card:hover{transform:none}}
