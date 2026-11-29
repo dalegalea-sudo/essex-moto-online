@@ -203,7 +203,7 @@ if (yearElement) yearElement.textContent = new Date().getFullYear();
         <label>Delivery postcode<input name="postcode" required autocomplete="postal-code" placeholder="Postcode"></label>
         <button class="button button-blue" type="submit">Continue to secure checkout</button>
       </form>
-      <p class="basket-empty-help">Card payments are collected at checkout. Supplier fulfilment is subject to availability; if an item cannot be supplied, we will contact you and arrange a refund. Pre-assembly/PDI is quoted separately where available.</p>
+      <p class="basket-empty-help">Card payments are collected securely at checkout. Pre-assembly/PDI is quoted separately where available.</p>
     </div>`;
   document.body.appendChild(panel);
 
