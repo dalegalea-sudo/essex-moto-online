@@ -68,7 +68,7 @@ if (enquiryForm) enquiryForm.addEventListener('submit', e => {
     'Name: ' + data.get('name') + '\nEmail: ' + data.get('email') +
     '\nInterested in: ' + data.get('interest') + '\n\n' + data.get('message')
   );
-  const businessEmail = e.currentTarget.dataset.businessEmail || 'info@essex-moto.co.uk';
+  const businessEmail = e.currentTarget.dataset.businessEmail || 'contact@essex-moto.co.uk';
   window.location.href = `mailto:${businessEmail}?subject=${subject}&body=${body}`;
 });
 const yearElement = document.getElementById('year');
