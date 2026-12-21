@@ -508,78 +508,26 @@ input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-vis
 @media(max-width:600px){.header{box-shadow:0 0 9px rgba(39,223,255,.4)}.button-blue{box-shadow:0 0 9px rgba(39,223,255,.55),0 0 17px rgba(0,109,255,.34)}.category-card,.product-card,.featured-product{box-shadow:0 0 12px rgba(0,118,255,.16)}}
 @media(prefers-reduced-motion:reduce){.button-blue,.nav .nav-cta,.filter,.subfilter,.category-card,.product-card,.featured-product,.package-card{transition:none!important}.button-blue:hover,.category-card:hover,.product-card:hover,.featured-product:hover,.package-card:hover{transform:none}}
 
-/* Essex Moto — violet and electric blue */
-:root {
-  --em-spectrum:linear-gradient(105deg,#32f6ff,#337aff 35%,#a461ff 68%,#ff72ea);
-  --em-violet:#ce9aff;
-}
-body {
-  background:radial-gradient(ellipse 80% 640px at 95% 0,#44127a88,transparent),
-    radial-gradient(ellipse 65% 820px at 0 310px,#0048a966,transparent),#050716;
-}
-.topline {
-  background:linear-gradient(110deg,#051634,#163f9a 27%,#631ab2 72%,#29094a);
-  color:white;border-bottom:1px solid #c789ff;text-shadow:0 1px 3px #130328;
-}
-.header {
-  background:linear-gradient(110deg,#020919 20%,#0a1030 60%,#2c0b4d);
-  border-image:var(--em-spectrum) 1;
-  box-shadow:0 3px 14px #6c36ff66,0 1px 5px #00dfff80;
-}
-.nav a:not(.nav-cta):hover,.menu-toggle,.hero .eyebrow {
-  color:#eccfff;text-shadow:0 0 10px #b258ff,0 0 22px #803bff;
-}
-.button-blue,.nav .nav-cta,.filter.active,.subfilter.active {
-  background:linear-gradient(110deg,#004bc6,#4b31ce 55%,#8117bc);
-  color:#fff;border-color:#aeacff;
-  box-shadow:inset 0 1px 0 #ffffff45,-3px 0 13px #008cff70,4px 1px 16px #ac25ff75;
-}
-.button-blue:not(:disabled):hover,.nav .nav-cta:hover {
-  background:linear-gradient(105deg,#123ec0,#7d19af);
-  box-shadow:0 0 9px #df98ff,0 0 24px #982bff99;color:white;
-}
-.hero-actions .button-outline:nth-child(even),.subfilter:not(.active) {
-  border-color:#b378ff;box-shadow:inset 0 0 15px #8928fa33;
-}
-.hero,#new-for-2027 {
-  background:
-    linear-gradient(117deg,transparent 71%,#a56aff30 71% 72%,transparent 72% 73%,#de93ff36 73% 73.4%,transparent 73.4%),
-    radial-gradient(ellipse at top right,#831ec4,transparent 54%),
-    radial-gradient(ellipse at left center,#063fa2,transparent 62%),#080b24 !important;
-}
-#new-for-2027 {
-  border-color:#aa75ff !important;
-  box-shadow:inset 0 0 34px #6924ff50,0 0 20px #892cff65 !important;
-}
-#new-2027-heading {
-  text-shadow:2px 3px #3825a8,4px 5px #aa37ee,0 0 19px #67deff !important;
-}
-#new-for-2027 > p:nth-last-child(2) {
-  background:linear-gradient(105deg,#004fba,#5921bb,#961499) !important;
-  border-block:1px solid #dcadff;
-}
-:is(.featured-product,.product-card,.category-card,.package-card,#new-for-2027 article) {
-  --rim:#37e6ff;--halo:#009aff50;
-  border-color:var(--rim) !important;
-  box-shadow:0 0 15px var(--halo),inset 0 2px var(--rim);
-}
-:is(.featured-product,.product-card,.category-card,.package-card,#new-for-2027 article):nth-child(even) {
-  --rim:#c686ff;--halo:#a132ff70;
-}
-#new-for-2027 article:nth-child(even) {
-  background:linear-gradient(145deg,#32145d,#130d35) !important;
-}
-:is(.featured-product,.product-card,.category-card,.package-card,#new-for-2027 article):is(:hover,:focus-within) {
-  box-shadow:0 0 8px var(--rim),0 0 26px var(--halo);
-}
-.section-heading h2,.stock-heading h2,.contact h2 {
-  text-shadow:0 0 15px #8950ff88;
-}
-.section-heading h2::before,.stock-heading h2::before {
-  content:"";display:inline-block;width:.65em;height:.75em;margin-inline:.12em .35em;
-  transform:skew(-18deg);background:linear-gradient(90deg,#34eeff 28%,transparent 28% 37%,#806aff 37% 65%,transparent 65% 74%,#e578ff 74%);
-}
-.product-price,.featured-product-price,.package-price {
-  color:#81fff0;text-shadow:0 0 12px #00ffdf55;
-}
-:is(a,button,input,select):focus-visible {outline:3px solid #ffdf80;outline-offset:3px}
+
+/* Electric blue shop and junior collection */
+body{background:#010409;color:#f3f9ff}
+.topline,.header{background:#01040a!important;border-bottom:1px solid #129fff!important;box-shadow:0 1px 16px #007eff80!important}
+.hero,#new-for-2027{background:radial-gradient(ellipse at top right,#003578,transparent 62%),#010710!important;border-color:#119aff!important}
+#new-for-2027 article,.product-card,.featured-product,.package-card,.category-card,.bike-card{background:#030d1b!important;border:1px solid #138df2!important;box-shadow:0 0 14px #0079ff36!important}
+#new-for-2027>p{color:#b3e7ff!important}
+#new-for-2027>p:nth-last-child(2){background:#003487!important}
+.button-blue,.nav .nav-cta,.filter.active,.subfilter.active,.bike-card .btn{background:linear-gradient(110deg,#0055c5,#063f99)!important;border:1px solid #48bfff!important;color:#fff!important;box-shadow:0 0 13px #007fff77!important}
+.product-price,.featured-product-price,.package-price{color:#89d9ff!important;text-shadow:0 0 12px #007eff88}
+:is(.product-card,.bike-card){scroll-margin-top:135px}
+.junior-kit{width:min(94%,1220px);margin:clamp(18px,3vw,42px) auto;padding:0 0 12px}
+.junior-kit header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.junior-kit h2{margin:0;color:white;font-size:clamp(24px,4vw,48px);line-height:1.1;text-transform:uppercase;font-style:italic;font-weight:900;text-shadow:0 0 16px #007eff;border-left:6px solid #119fff;padding-left:12px}
+.junior-kit header a{font-weight:750;color:#92dcff;text-decoration:underline;text-underline-offset:4px}
+.junior-kit>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.5vw,20px)}
+.junior-kit>div a{display:flex;flex-direction:column;background:#030e1d;border:1px solid #178aff;box-shadow:0 0 14px #007fff52;border-radius:12px;overflow:hidden;color:#fff;text-decoration:none}
+.junior-kit img{background:white;width:100%;height:auto;aspect-ratio:1.18;object-fit:contain}
+.junior-kit span,.junior-kit strong{padding:12px 12px 0;font-weight:800;font-size:clamp(15px,1.6vw,21px)}
+.junior-kit strong{color:#7cd5ff;margin-top:auto;padding:6px 12px 14px}
+.junior-kit>div a:is(:hover,:focus-visible){border-color:white;box-shadow:0 0 23px #008bff99}
+.gear-hero .hero-photo{object-fit:contain;background:white}
+@media(max-width:720px){.junior-kit>div{grid-template-columns:repeat(2,minmax(0,1fr))}.junior-kit header a{font-size:14px}}

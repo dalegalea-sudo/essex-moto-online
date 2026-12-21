@@ -1425,6 +1425,76 @@
         "XL – 62 cm",
         "XXL – 64 cm"
       ]
+    },
+    {
+      "id": "wulfsport-cub-racing-suit-blue",
+      "name": "Wulfsport Cub Racing Suit – Blue",
+      "unitAmount": 3999,
+      "shippingClass": "medium",
+      "sizeOptions": [
+        "XS – 3–4 years",
+        "S – 5–6 years",
+        "M – 7–8 years",
+        "L – 9–10 years",
+        "XL – 11–12 years"
+      ],
+      "available": true,
+      "stockStatus": "In stock",
+      "stockChecked": "2026-12-21",
+      "supplierUrl": "https://www.stormbuggies.com/products/wulfsport-cub-racing-suit-blue",
+      "sizeOptionSource": "Storm Buggies product selector"
+    },
+    {
+      "id": "wulfsport-kids-attack-gloves-blue",
+      "name": "Wulfsport Kids Attack Gloves – Blue",
+      "unitAmount": 1595,
+      "shippingClass": "gloves",
+      "sizeOptions": [
+        "XXXS",
+        "XXS",
+        "XS"
+      ],
+      "available": true,
+      "stockStatus": "In stock",
+      "stockChecked": "2026-12-21",
+      "supplierUrl": "https://www.stormbuggies.com/products/wulfsport-kids-attack-gloves-blue",
+      "sizeOptionSource": "Storm Buggies product selector"
+    },
+    {
+      "id": "2024-wulfsport-corsair-kids-race-pants-blue",
+      "name": "Wulfsport Corsair Kids Race Trousers – Blue",
+      "unitAmount": 4495,
+      "shippingClass": "small",
+      "sizeOptions": [
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "26 inch",
+        "28 inch"
+      ],
+      "available": true,
+      "stockStatus": "In stock",
+      "stockChecked": "2026-12-21",
+      "supplierUrl": "https://www.stormbuggies.com/products/2024-wulfsport-corsair-kids-race-pants-blue",
+      "sizeOptionSource": "Storm Buggies product selector"
+    },
+    {
+      "id": "wulfsport-cub-racing-suit-black",
+      "name": "Wulfsport Cub Racing Suit – Black",
+      "unitAmount": 3999,
+      "shippingClass": "medium",
+      "sizeOptions": [
+        "XS – 3–4 years",
+        "S – 5–6 years",
+        "M – 7–8 years",
+        "L – 9–10 years",
+        "XL – 11–12 years"
+      ],
+      "available": true,
+      "stockStatus": "In stock",
+      "stockChecked": "2026-12-21",
+      "supplierUrl": "https://www.stormbuggies.com/products/wulfsport-cub-racing-suit-black",
+      "sizeOptionSource": "Storm Buggies product selector"
     }
   ],
   "deliveryBandsPence": {
