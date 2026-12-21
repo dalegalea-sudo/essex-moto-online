@@ -1390,6 +1390,41 @@
       "shippingClass": "bike",
       "supplierUrl": "https://www.stormbuggies.com/products/3000w-pro-48v-electric-dirt-bike-14-12-black",
       "stockChecked": "2026-12-21"
+    },
+    {
+      "id": "wulfsport-adults-attack-gloves-yellow",
+      "name": "Wulfsport Adults Attack Gloves – Yellow",
+      "unitAmount": 1795,
+      "stockStatus": "In stock",
+      "available": true,
+      "shippingClass": "small",
+      "supplierUrl": "https://www.stormbuggies.com/products/wulfsport-adults-attack-gloves-yellow",
+      "stockChecked": "2026-12-21",
+      "sizeOptions": [
+        "Small",
+        "Medium",
+        "Large",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "2026-wulfsport-adults-astral-helmet-red",
+      "name": "2026 Wulfsport Adults Astral Helmet – Red",
+      "unitAmount": 6499,
+      "stockStatus": "In stock",
+      "available": true,
+      "shippingClass": "medium",
+      "supplierUrl": "https://www.stormbuggies.com/products/2026-wulfsport-adults-astral-helmet-red",
+      "stockChecked": "2026-12-21",
+      "sizeOptions": [
+        "XS – 54 cm",
+        "Small – 56 cm",
+        "Medium – 58 cm",
+        "Large – 60 cm",
+        "XL – 62 cm",
+        "XXL – 64 cm"
+      ]
     }
   ],
   "deliveryBandsPence": {
