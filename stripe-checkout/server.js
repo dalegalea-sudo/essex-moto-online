@@ -168,12 +168,11 @@ app.post("/api/create-checkout-session", async (req, res) => {
       }
       seen.add(key);
       const tier = product.shippingClass;
-      if (!["bike", "medium", "small"].includes(tier)) {
+      if (!["bike", "medium", "small", "helmet", "gloves"].includes(tier)) {
         return res.status(409).json({ error: "Delivery category not set for a selected product. Contact Essex Moto before paying." });
       }
       if (tier === "bike") bikeQuantity += entry.qty;
-      else if (tier === "medium") parcelTier = "medium";
-      else if (!parcelTier) parcelTier = "small";
+      else if (!parcelTier || catalogue.deliveryBandsPence[tier] > catalogue.deliveryBandsPence[parcelTier]) parcelTier = tier;
       const amount = product.unitAmount * entry.qty;
       subtotal += amount;
       lineItems.push({

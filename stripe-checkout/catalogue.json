@@ -57,7 +57,7 @@
       "unitAmount": 4995,
       "stockStatus": "In stock",
       "available": true,
-      "shippingClass": "medium",
+      "shippingClass": "helmet",
       "sizeOptions": [
         "Small – 48 cm",
         "Medium – 50 cm",
@@ -92,7 +92,7 @@
       "unitAmount": 1595,
       "stockStatus": "In stock",
       "available": true,
-      "shippingClass": "small",
+      "shippingClass": "gloves",
       "sizeOptions": [
         "XXXS – 3–4 years",
         "XXS – 5–7 years",
@@ -227,7 +227,7 @@
       "unitAmount": 6499,
       "stockStatus": "In stock",
       "available": true,
-      "shippingClass": "medium",
+      "shippingClass": "helmet",
       "supplierUrl": "https://www.stormbuggies.com/products/2026-wulfsport-adults-astral-helmet-blue",
       "stockChecked": "2026-12-21",
       "sizeOptions": [
@@ -893,7 +893,7 @@
       "unitAmount": 4995,
       "stockStatus": "In stock",
       "available": true,
-      "shippingClass": "medium",
+      "shippingClass": "helmet",
       "supplierUrl": "https://www.stormbuggies.com/products/wulfsport-kids-air-x-helmet-blue-new-2025",
       "stockChecked": "2026-12-21",
       "sizeOptions": [
@@ -909,7 +909,7 @@
       "unitAmount": 4995,
       "stockStatus": "In stock",
       "available": true,
-      "shippingClass": "medium",
+      "shippingClass": "helmet",
       "supplierUrl": "https://www.stormbuggies.com/products/wulfsport-kids-air-x-helmet-green-new-2025",
       "stockChecked": "2026-12-21",
       "sizeOptions": [
@@ -925,7 +925,7 @@
       "unitAmount": 6499,
       "stockStatus": "In stock",
       "available": true,
-      "shippingClass": "medium",
+      "shippingClass": "helmet",
       "supplierUrl": "https://www.stormbuggies.com/products/2026-wulfsport-adults-astral-helmet-black",
       "stockChecked": "2026-12-21",
       "sizeOptions": [
@@ -943,7 +943,7 @@
       "unitAmount": 1795,
       "stockStatus": "In stock",
       "available": true,
-      "shippingClass": "small",
+      "shippingClass": "gloves",
       "supplierUrl": "https://www.stormbuggies.com/products/wulfsport-adults-attack-gloves-blue",
       "stockChecked": "2026-12-21",
       "sizeOptions": [
@@ -1397,7 +1397,7 @@
       "unitAmount": 1795,
       "stockStatus": "In stock",
       "available": true,
-      "shippingClass": "small",
+      "shippingClass": "gloves",
       "supplierUrl": "https://www.stormbuggies.com/products/wulfsport-adults-attack-gloves-yellow",
       "stockChecked": "2026-12-21",
       "sizeOptions": [
@@ -1414,7 +1414,7 @@
       "unitAmount": 6499,
       "stockStatus": "In stock",
       "available": true,
-      "shippingClass": "medium",
+      "shippingClass": "helmet",
       "supplierUrl": "https://www.stormbuggies.com/products/2026-wulfsport-adults-astral-helmet-red",
       "stockChecked": "2026-12-21",
       "sizeOptions": [
@@ -1430,7 +1430,9 @@
   "deliveryBandsPence": {
     "small": 1000,
     "medium": 2000,
-    "bike": 10200
+    "bike": 10200,
+    "helmet": 1095,
+    "gloves": 395
   },
   "deliveryCalculation": "Per basket: £102 per vehicle, plus one parcel rate (£20 if any medium parcel items, otherwise £10 for small parcel items).",
   "deliveryRateSource": "Essex Moto customer prices agreed 2026-11-23; not verified Storm Buggies wholesale delivery charges."
