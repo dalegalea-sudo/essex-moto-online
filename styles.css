@@ -531,3 +531,10 @@ body{background:#010409;color:#f3f9ff}
 .junior-kit>div a:is(:hover,:focus-visible){border-color:white;box-shadow:0 0 23px #008bff99}
 .gear-hero .hero-photo{object-fit:contain;background:white}
 @media(max-width:720px){.junior-kit>div{grid-template-columns:repeat(2,minmax(0,1fr))}.junior-kit header a{font-size:14px}}
+
+.junior-kit span,.junior-kit h2,.product-card h3,.category-card h3,.package-card h3,.featured-product h3,.bike-card h3,#new-for-2027 article h3,#new-2027-heading{color:#65e5ff!important;text-shadow:0 0 5px #006ffc,0 0 14px #0070ffad!important}
+.kit-links{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.kit-links a{flex:1 1 160px;text-align:center;background:#021129;border:1px solid #169aff;border-radius:9px;color:#7ce9ff;padding:13px 9px;font-weight:800;text-decoration:none;text-shadow:0 0 10px #007bff}
+.kit-links a:hover,.kit-links a:focus-visible{background:#053278;box-shadow:0 0 12px #009bff}
+.kit-size{display:block;margin:9px 0;font-size:14px;color:#cceaff}
+.kit-size select{display:block;background:white;color:#081522;width:100%;margin:4px 0;padding:10px;font-size:16px;border-radius:6px}
