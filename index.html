@@ -43,7 +43,26 @@ if (location.hostname === 'essex-moto.co.uk' || location.hostname === 'www.essex
 .riding-packages .package-price{color:#60bfff}
 .package-smallprint{color:#bdd6ee;font-size:14px;margin-top:24px}
 </style>
-<style>.model-film{margin:12px;padding:10px 12px;border:1px solid #2873ac;background:#061932;color:#fff;border-radius:9px;font:600 15px/1.45 Arial,sans-serif;text-align:center;min-width:0}.model-film summary{list-style:none;cursor:pointer;padding:4px}.model-film summary::-webkit-details-marker{display:none}.model-film iframe{display:block;border:0;width:100%;aspect-ratio:16/9;margin:8px auto}.model-film a{color:#88ceff;text-decoration:underline;font-size:13px}.model-film small{display:block;color:#c2d9ee}</style></head>
+<style>.model-film{margin:12px;padding:10px 12px;border:1px solid #2873ac;background:#061932;color:#fff;border-radius:9px;font:600 15px/1.45 Arial,sans-serif;text-align:center;min-width:0}.model-film summary{list-style:none;cursor:pointer;padding:4px}.model-film summary::-webkit-details-marker{display:none}.model-film iframe{display:block;border:0;width:100%;aspect-ratio:16/9;margin:8px auto}.model-film a{color:#88ceff;text-decoration:underline;font-size:13px}.model-film small{display:block;color:#c2d9ee}</style><style>
+/* Blue surrounds for the range photos. */
+.category-card .category-art {
+  background: radial-gradient(ellipse at 50% 30%, #35c5ff 0%, #087aed 52%, #003786 100%);
+}
+.category-card .category-art::before,
+.category-card .category-art::after { content: none; }
+.category-card .category-art + .guide-photo { display: none; }
+.category-card .category-art .category-photo {
+  position: relative;
+  width: auto;
+  max-width: calc(100% - 20px);
+  height: auto;
+  max-height: calc(100% - 20px);
+  border-radius: 6px;
+  padding: 0;
+  box-shadow: 0 0 22px #002e7c55;
+}
+</style>
+</head>
 <body>
   <div class="topline">ESSEX MOTO <span>•</span> QUADS, DIRT BIKES, RIDING GEAR & SPARE PARTS</div>
   <header class="header">
