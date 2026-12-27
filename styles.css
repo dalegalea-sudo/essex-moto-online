@@ -179,7 +179,6 @@
 .topline{position:relative;overflow:hidden;background:linear-gradient(90deg,#071426,#12365a 48%,#071426);border-bottom:1px solid rgba(220,239,255,.22)}
 .topline:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,#58aaff,#e8f5ff,#d9bd79,#58aaff);box-shadow:0 0 12px #79c4ff}
 .header{box-shadow:0 8px 28px rgba(0,0,0,.28)}
-.header:after{content:"";position:absolute;left:5vw;right:5vw;bottom:-1px;height:3px;background:repeating-linear-gradient(90deg,#4ba5ff 0 7px,transparent 7px 22px,#e9d49a 22px 28px,transparent 28px 44px);opacity:.85;pointer-events:none}
 .hero{position:relative;background:radial-gradient(ellipse at 78% 48%,#1a426b 0,#0a1c33 42%,#071426 75%)}
 .hero:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.34;background-image:radial-gradient(circle,#eaf6ff 1px,transparent 1.8px),radial-gradient(circle,#8dcaff 1px,transparent 2px);background-size:74px 74px,113px 113px;background-position:8px 12px,38px 52px;mask-image:linear-gradient(110deg,transparent 8%,#000 100%)}
 .christmas-banner{isolation:isolate;min-height:260px;border:1px solid #8bbde5;background:radial-gradient(ellipse at 88% 12%,rgba(67,151,220,.36),transparent 34%),radial-gradient(ellipse at 5% 100%,rgba(36,104,164,.3),transparent 45%),linear-gradient(112deg,#061326 0%,#12365a 58%,#142d42 100%);box-shadow:0 18px 55px rgba(0,0,0,.34),inset 0 0 55px rgba(118,190,245,.08)}
@@ -200,7 +199,7 @@
 /* Gentle snow accents; keep motion subtle and mobile-friendly */
 @media(prefers-reduced-motion:no-preference){.christmas-banner:after{animation:festive-snow 16s linear infinite alternate}.package-card{transition:transform .2s ease,border-color .2s ease}}
 @keyframes festive-snow{from{background-position:0 0,20px 10px,30px 0,0 20px}to{background-position:0 55px,20px 70px,30px 50px,0 65px}}
-@media(max-width:600px){.christmas-banner{min-height:220px}.header:after{left:4vw;right:4vw}.christmas-packages:before{letter-spacing:7px;font-size:14px}}
+@media(max-width:600px){.christmas-banner{min-height:220px}.christmas-packages:before{letter-spacing:7px;font-size:14px}}
 
 
 /* Christmas visual upgrade — festive lights, snow-glow and illustrated gift stack.
